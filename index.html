@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="林若晴的個人電子名片" />
+  <title>林若晴 — Creative Technologist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <nav class="nav shell">
+    <a class="monogram" href="#top" aria-label="回到首頁">R.</a>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="切換深淺色主題"><span class="sun">☀</span><span class="moon">☾</span></button>
+      <button class="lang-btn" id="langToggle" aria-label="切換語言">EN</button>
+      <a class="nav-contact" href="#contact" data-i18n="navContact">聯絡我</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroKicker">TAIPEI · TAIWAN · 2026</p>
+        <h1 class="reveal"><span data-i18n="heroTitle1">讓想像，</span><br><em data-i18n="heroTitle2">有了觸感。</em></h1>
+        <p class="hero-intro reveal" data-i18n="heroIntro">林若晴是跨領域創意科技工作者，透過設計、程式與影像，為日常製造一點意料之外的驚喜。</p>
+        <div class="hero-links reveal"><a href="#about" data-i18n="explore">探索我的宇宙 <span>↓</span></a><a href="mailto:hello@ruoqing.studio" data-i18n="sayHello">說聲嗨 <span>↗</span></a></div>
+      </div>
+      <div class="hero-art reveal-art" aria-label="林若晴的個人肖像">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div><div class="orb orb-three"></div>
+        <div class="portrait-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=85" alt="林若晴的虛構肖像" /><div class="portrait-glow"></div></div>
+        <p class="orbit-text">CURIOUS · HUMAN · ALWAYS · MAKING · </p>
+        <div class="pixel-card"><span>01</span><b data-i18n="pixelLabel">人類感知<br>研究中</b></div>
+      </div>
+      <div class="hero-scroll" data-i18n="scroll">向下捲動</div>
+    </section>
+
+    <section class="manifesto shell" id="about">
+      <p class="section-label" data-i18n="aboutLabel">01 — 關於我</p>
+      <h2><span data-i18n="aboutTitle1">好奇心是我的</span> <em data-i18n="aboutTitle2">作業系統。</em></h2>
+      <div class="about-grid"><p data-i18n="aboutText">我相信好的科技不該令人退縮，而該讓人更願意靠近。從一盞會呼吸的燈，到一個陪伴城市散步的聲音裝置，我總是從人的感受出發，把抽象的可能性，做成可以看見、聽見與觸摸的體驗。</p><div class="mini-facts"><div><span>08</span><small data-i18n="factYears">年創意實踐</small></div><div><span>32</span><small data-i18n="factProjects">個發表專案</small></div><div><span>12</span><small data-i18n="factCities">座合作城市</small></div></div></div>
+    </section>
+
+    <section class="work-section" id="work"><div class="shell">
+      <p class="section-label" data-i18n="workLabel">02 — 精選事蹟</p>
+      <div class="work-heading"><h2 data-i18n="workTitle">把「如果」做成了現實。</h2><p data-i18n="workText">一些曾讓我熬夜、雀躍，也想與你分享的片段。</p></div>
+      <div class="projects">
+        <article class="project project-large tilt-card"><div class="project-image image-wave"><div class="wave-line"></div><div class="wave-line"></div><div class="wave-line"></div><span class="project-index">01 / 03</span></div><div class="project-info"><p data-i18n="p1Type">互動裝置 · 2025</p><h3 data-i18n="p1Title">城市的呼吸</h3><span data-i18n="p1Text">把即時空氣品質轉譯成會呼吸的光。</span></div></article>
+        <article class="project tilt-card"><div class="project-image image-archive"><div class="archive-sun"></div><div class="archive-stairs"></div><span class="project-index">02 / 03</span></div><div class="project-info"><p data-i18n="p2Type">數位體驗 · 2024</p><h3 data-i18n="p2Title">記憶採集所</h3><span data-i18n="p2Text">一座收納陌生人聲音的線上島嶼。</span></div></article>
+        <article class="project tilt-card"><div class="project-image image-type"><span>嗨<br>HELLO</span><span class="project-index">03 / 03</span></div><div class="project-info"><p data-i18n="p3Type">品牌系統 · 2023</p><h3 data-i18n="p3Title">微光節</h3><span data-i18n="p3Text">讓每一盞小燈都成為相遇的理由。</span></div></article>
+      </div>
+    </div></section>
+
+    <section class="play shell"><div class="play-copy"><p class="section-label" data-i18n="playLabel">03 — 非工作模式</p><h2 data-i18n="playTitle">收集光、聲音，<br>還有路上的小事。</h2><p data-i18n="playText">當我不在畫面前，通常在底片相機後、黑膠唱片旁，或某個第一次造訪的街角。</p></div><div class="interests"><button class="interest active"><span data-i18n="interest1">底片攝影</span><i>◉</i></button><button class="interest"><span data-i18n="interest2">城市漫遊</span><i>↗</i></button><button class="interest"><span data-i18n="interest3">合成器音樂</span><i>⌁</i></button><button class="interest"><span data-i18n="interest4">手沖咖啡</span><i>✦</i></button></div></section>
+
+    <section class="contact" id="contact"><div class="shell contact-inner"><p class="section-label" data-i18n="contactLabel">04 — 保持聯繫</p><h2 data-i18n="contactTitle">下一個好點子，<br><em>也許就從一封信開始。</em></h2><a class="email" href="mailto:hello@ruoqing.studio">hello@ruoqing.studio <span>↗</span></a><div class="socials"><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="LinkedIn">LinkedIn</a><a href="#" aria-label="Behance">Behance</a><a href="#" aria-label="小紅書">Xiaohongshu</a></div></div></section>
+  </main>
+  <footer class="shell"><span>© 2026 RUOQING LIN</span><span data-i18n="footer">用好奇心製作於台北</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
